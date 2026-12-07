@@ -8,6 +8,7 @@ Small tools for the team, mostly for macOS. Each tool has its own folder with a 
 | [pdf-tools](pdf-tools/) | Right-click PDF jobs in Finder: make scans searchable (OCR), merge, split, and convert Office files to PDF. |
 | [doc-fontcheck](doc-fontcheck/) | Checks Word, PowerPoint and Excel files for fonts that Pages or Word for Mac will swap, like `Inter SemiBold` from Google Docs. |
 | [google-fonts](google-fonts/) | Double-click to install 16 common Google Fonts families, Inter included. Works offline, because the font files are in the repo. An optional second button gets the latest versions from Google. |
+| [obsidian-md-fix](obsidian-md-fix/) | A guide to the Markdown mistakes that break Obsidian notes (often made by AI agents), and a script that fixes the two worst: tables that show raw pipes, and `<placeholders>` that stop the rest of a note formatting. Can run as a Claude Code hook. |
 
 ## Get the tools
 
